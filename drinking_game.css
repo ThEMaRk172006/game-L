@@ -1,0 +1,67 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: #2c3e50; /* สีพื้นหลังเข้ม */
+    color: #ecf0f1; /* สีตัวอักษรอ่อน */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #34495e; /* สีคอนเทนเนอร์ */
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    max-width: 400px;
+    width: 90%;
+}
+
+.card-box {
+    min-height: 150px;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+    background: #e74c3c; /* สีการ์ดเริ่มต้น (แดง) */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: background 0.3s ease;
+}
+
+.card-box.truth { background: #3498db; } /* สีน้ำเงินสำหรับ Truth */
+.card-box.dare { background: #f1c40f; } /* สีเหลืองสำหรับ Dare */
+.card-box.drink { background: #e74c3c; } /* สีแดงสำหรับ Drink */
+
+#draw-button, button {
+    background: #2ecc71; /* สีปุ่มหลัก (เขียว) */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s;
+}
+
+#draw-button:hover, button:hover {
+    background: #27ae60;
+}
+
+#next-player-input {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    margin: 5px;
+    width: 60%;
+}
+
+.footer {
+    margin-top: 20px;
+    font-size: 0.8em;
+    color: #95a5a6;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เกมวงเหล้าออนไลน์ 🍻</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>เกมวงเหล้า (Truth or Dare/Drink)</h1>
+        <div id="card-box" class="card-box">
+            <h2>กดปุ่มเพื่อเริ่ม!</h2>
+            <p>ตาของ: <span id="current-player">ผู้เล่นคนแรก</span></p>
+        </div>
+        
+        <button id="draw-button" onclick="drawCard()">สุ่มการ์ด!</button>
+        
+        <p id="next-player-info">ผู้เล่นคนถัดไป: <input type="text" id="next-player-input" placeholder="ป้อนชื่อ"></p>
+        <button onclick="nextPlayer()">เปลี่ยนตา</button>
+
+        <p class="footer">เล่นอย่างมีความรับผิดชอบนะคะ/ครับ! 💖</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
